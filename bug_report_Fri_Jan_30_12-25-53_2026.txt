@@ -1,0 +1,69 @@
+app-title:
+objdictedit
+
+app-version:
+$Revision: 1.48 $
+
+cwd:
+L:\CANopen\objdictgen
+
+date:
+Fri Jan 30 12:25:53 2026
+
+e-type:
+<class 'TypeError'>
+
+e-value:
+Menu.Append(): arguments did not match any overloaded call:
+  overload 1: 'help' is not a valid keyword argument
+  overload 2: 'help' is not a valid keyword argument
+  overload 3: 'help' is not a valid keyword argument
+
+locals:
+    self: <__main__.objdictedit object at 0x00000187A1A09000>
+    profile: 'DS-404'
+    edititem: <wx._core.MenuItem object at 0x00000187A1A0BF40>
+    length: 7
+    i: 0
+    additem: <wx._core.MenuItem object at 0x00000187AD0D0160>
+    text: 'Alarm function block'
+    indexes: [25856, 25859, 25860, 25861, 25862, 25863, 25864, 25865, 25866, 25867, 25868, 25869, 25870, 29952, 29956, 29962, 29963, 34048, 34052, 34058, 34059, 38144, 38148, 38154, 38155]
+    new_id: WindowIDRef: -31876
+
+platform:
+Windows-10-10.0.26200-SP0
+
+python-version:
+3.11.9
+
+self:
+    Manager: <nodemanager.NodeManager object at 0x00000187A1A0EF50>
+    Frame: <__main__.objdictedit object at 0x00000187A1A09000>
+    ModeSolo: True
+    BusId: None
+    Closing: False
+    FileMenu: <wx._core.Menu object at 0x00000187A1A09090>
+    EditMenu: <wx._core.Menu object at 0x00000187A1A091B0>
+    AddMenu: <wx._core.Menu object at 0x00000187A1A09240>
+    HelpMenu: <wx._core.Menu object at 0x00000187A1A092D0>
+    FileOpened: <wx._core.Notebook object at 0x00000187A1A09630>
+    HelpBar: <wx._core.StatusBar object at 0x00000187A1A09510>
+    HtmlFrameOpened: []
+    FilePath: ''
+
+traceback:
+  File "L:\CANopen\objdictgen\objdictedit.py", line 554, in OnNewMenu
+    self.RefreshProfileMenu()
+  File "L:\CANopen\objdictgen\nodeeditortemplate.py", line 107, in RefreshProfileMenu
+    self.Frame.AddMenu.Append(help='', id=new_id, kind=wx.ITEM_NORMAL, text=text)
+<class 'TypeError'>: Menu.Append(): arguments did not match any overloaded call:
+  overload 1: 'help' is not a valid keyword argument
+  overload 2: 'help' is not a valid keyword argument
+  overload 3: 'help' is not a valid keyword argument
+
+wx-platform:
+__WXMSW__
+
+wx-version:
+4.2.1
+
